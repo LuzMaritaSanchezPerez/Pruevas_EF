@@ -1,0 +1,6 @@
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\bin\Debug\Clases.dll
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\bin\Debug\Clases.pdb
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\obj\Debug\Clases.dll
+C:\Users\jhoin\source\repos\Examen_Fnal _2026_1\Clases\obj\Debug\Clases.pdb
